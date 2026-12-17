@@ -1,0 +1,19 @@
+{
+  "id": "pr-024",
+  "channel": "pr",
+  "agency": "Inkhouse",
+  "client": "Databricks",
+  "title": "Databricks Case Study | Inkhouse",
+  "source_url": "https://inkhouse.com/case-study/databricks/",
+  "scraped_on": "2026-12-16",
+  "b2b": "yes",
+  "proof": "reach only",
+  "latest_year_seen": 2023,
+  "numbers_are": "agency-reported (not independently verified)",
+  "key_results": [
+    "In 2023, Databricks launched the first open-source, commercially viable large language model (LLM) to hit the market and, shortly after, we helped Databricks make waves ahead of its eminent Data + AI Summit by announcing its acquisition of MosaicML for $1.3B (during an industry-wide M&A cooling)."
+  ],
+  "fetched_with": "scrapling-http",
+  "words": 218,
+  "text": "In late 2020, Databricks officially launched its Lakehouse Platform and built on it further in 2023 with its Data Intelligence Platform, enabling organizations to unify their data and deliver on AI initiatives faster. We doubled down on what had worked well in the past—product and technology stories—while boosting business press, thought leadership for the CEO and customer impact stories. Maximizing what already existed while simultaneously pursuing evergreen creative stories ensured a steady drumbeat of coverage, and invaluable relationship-building with top-tier media. We also developed Databricks’ social media voice and used several channels to amplify and extend the reach of its business story.\nIn 2023, Databricks launched the first open-source, commercially viable large language model (LLM) to hit the market and, shortly after, we helped Databricks make waves ahead of its eminent Data + AI Summit by announcing its acquisition of MosaicML for $1.3B (during an industry-wide M&A cooling). This was an essential moment in solidifying the company’s role as a pioneer and innovator in the generative AI space, offering a viable vision for businesses to efficiently thrive in an era of changing customer and employee expectations. Developing this innovation story not only put Databricks in the AI limelight in broadcast, technology and business media, but also paid homage to the company’s roots in—and lasting commitment to—the open-source community."
+}
