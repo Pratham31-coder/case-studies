@@ -1,0 +1,91 @@
+channel,priority,source_type,agency,client,b2b,headline_claim,url
+pr,1,agency,Whiteoaks International,Omnico,yes,Over £12M in leads converted to qualified opportunities,https://whiteoaks.co.uk/work/omnico-integrated-marketing/
+pr,1,agency,INK Communications,Anaconda,yes,800+ sales-accepted leads; ~$123K marketing revenue,https://ink-co.com/case-study/research-that-drives-revenue-and-authority/
+pr,1,agency,INK Communications,Yonder,yes,Marketing-qualified leads +94%,https://ink-co.com/case-study/media-relations-covid-19/
+pr,1,agency,Three Rings,Caylent,yes,450 leads; 55 influenced conversions,https://www.threeringsinc.com/our-work/caylent-at-re-invent
+pr,1,agency,Three Rings,Netrio,yes,99 qualified opportunities,https://www.threeringsinc.com/case-studies/netrio-case-study
+pr,1,agency,Resonance,CybSafe,yes,16 deals directly influenced; 296 report downloads,https://www.resonancecrowd.com/case-studies/behave-campaign-cybsafe
+pr,1,agency,Fantastic Media,Adventoris,yes,Revenue +45%; SaaS revenue +75% YoY,https://www.fantasticmedia.co.uk/our-work/adventoris-swiftcloud/
+pr,1,agency,En Serio,Coingarden,no,50 new customers,https://enserio.nl/en/cases/blockchain-pr-case-launch-coingarden/
+pr,1,agency,Caster Communications,The Khronos Group,yes,700 new member requests in 48 hours,https://castercomm.com/case-study/the-khronos-group-launching-a-first-of-its-kind-forum/
+pr,1,agency,Chirp,OfficeSpace Software,yes,181 leads; 165 demo requests; 7 closed deals; $140K ARR,https://www.chirppr.com/delivering-results-that-matter-case-study
+pr,1,agency,Refresh PR,Distology,yes,75 sales leads,https://www.refreshpr.co.uk/our-work/distology-the-future-of-cybersecurity/
+pr,1,agency,Refresh PR,Culture Shift,yes,94+ leads,https://www.refreshpr.co.uk/our-work/culture-shift-paying-the-price-for-problematic-behaviour/
+pr,1,agency,Growth Partners Media,Leave Me Alone,no,"$10K MRR; 10,000+ users",https://growthpartners.online/stories/how-leave-me-alone-went-from-a-side-project-to-10k-mrr
+pr,1,agency,AMBITIOUS,Xledger,yes,105 marketing-qualified leads,https://www.ambitiouspr.co.uk/portfolio-item/xledger-future-cfo-campaign/
+pr,1,agency,MRB Public Relations,Sir Lancelot's Armor,no,Sales +105% in ~7 weeks,https://mrbpr.com/results-blog/19-press/35-sir-lancelots-armor-pr-week
+pr,1,agency,CloudNine PR,Searchmetrics,yes,20+ sales inquiries on day one,https://www.cloudninepr.com/case-studies/media-and-social-media-technology-pr-campaign-drives-awareness-and-leads-for-searchmetrics/
+pr,1,agency,Channel V Media,Bluecore,yes,300+ leads attributed to PR in one year,https://channelvmedia.com/pr-case-studies/bluecore/
+pr,1,agency,Alloy,SonicWall,yes,"1,381 MQLs in 24 hours",https://alloycrew.com/work/sonicwall-elevating-cybersecurity-brand-marketshare-through-pr
+pr,1,agency,Society 22 PR,Tapcart,yes,73 leads from an interview series,https://www.society22pr.com/tapcart
+pr,1,agency,Next PR,FUEL !nc,yes,247 inbound leads,https://www.nextpr.com/case-study/fuel-inc
+pr,1,agency,Next PR,FalconX,yes,72 new business leads,https://www.nextpr.com/case-study/falconx
+pr,1,agency,Harvard,Kalibrate,yes,265 MQLs; 12 sales opportunities,https://www.harvard.co.uk/work/kalibrate/
+pr,1,agency,Harvard,NavVis,yes,33 deals influenced; 581% ROI in direct markets,https://www.harvard.co.uk/work/b2b-brand-awareness-navvis/
+pr,1,agency,Cherish PR,Airtasker,no,"9,000 new registrations in seven months",https://www.cherishpr.com/portfolio/airtasker/
+pr,1,agency,Turchette,Yoran Imaging,yes,80+ sales leads,https://www.turchette.com/casestudy/yoran-imaging/
+pr,1,agency,Rice Communications,LinkedIn (APAC),yes,84 MQLs; 39 SDLs,https://ricecomms.com/driving-opportunities-in-apac
+pr,1,agency,Wildfire PR,Bango,yes,200+ sales leads,https://www.wildfirepr.com/work/the-app-ocalypse/
+pr,1,agency,Agent99 Public Relations,Digital Armour,yes,"Users 5,400 to 10,000",https://agent99pr.com/case-study/digital-armour/
+pr,1,agency,Volume Public Relations,PlayerLync,yes,$1M in enterprise sales,https://volumepr.com/technology-startup-launch-earns-volume-public-relations-platinum-gold-awards/
+pr,1,agency,trianglepr,CDL,yes,Revenue +12.5% YoY,https://www.trianglepr.co.uk/what-we-do/case-studies/talking-tech
+pr,1,agency,The LaunchPad Agency,OwnPhones,no,"$767,472 launch revenue",https://launchpadagency.com/case_study/ownphones/
+pr,1,agency,Agile Communications,HRLocker,yes,470+ marketing-qualified leads,https://agilecomms.co.uk/case/hrlocker/
+pr,1,agency,Mission North,Gemini,yes,148 funded custody accounts,https://www.missionnorth.com/case-studies/gemini
+pr,1,agency,The Key PR,Lalo,no,Users +300-400% after TechCrunch exclusive,https://www.thekeypr.com/case-studies/lalo
+pr,1,agency,Boscobel Marketing Communications,Electrosoft Services,yes,Annual revenue +200%,https://www.boscobel.com/electrosoft-case-study/
+pr,1,agency,Gabriel Marketing Group,Accessibility SaaS + 14 others (one page),yes,"1,400+ qualified leads; $600K+ revenue (accessibility SaaS)",https://www.gabrielmarketing.com/b2b-tech-pr-case-studies/
+pr,1,agency,Definition,Compleat Software,yes,93 new leads; organic traffic +50%,https://www.casestudies.com/company/definition/case-study/compleat-software-customer-case-study
+pr,1,founder,VentureApp (founder),VentureApp,yes,"1,300+ signups in 2 days from TechCrunch + Product Hunt",https://www.startups.com/articles/techcrunch-vs-producthunt-how-we-drove-1300-signups-in-2-days
+pr,1,founder,Productboard (team),Productboard,yes,"~5,000% trial sign-up increase in Disrupt week; new MRR",https://medium.com/productboard/we-took-part-in-techcrunch-disrupt-startup-battlefield-was-it-worth-it-5403c249fb72
+pr,1,founder,Travel-app founder,Travel app (TechCrunch + Buzzfeed),no,"~2,000 new users from one Buzzfeed list",https://www.prmarketingbollox.com/blog/what-matters-and-doesnt-when-getting-press-for-your-start-up
+pr,1,founder,Foraged (founder interview),Foraged,yes,"One TechCrunch article -> 15+ VC inbounds, $2.7M seed",https://exitboard.ai/episodes/techcrunch-seed-round-bessemer
+pr,1,agency,LF Channel,EcoVadis,yes,24% client growth in Spain in 2024,https://lfchannel.com/project/ecovadis/
+pr,1,agency,Channel V Media,Albert,no,400 inbound leads in one day,https://channelvmedia.com/pr-case-studies/albert/
+pr,1,agency,Channel V Media,Meteomatics,yes,3 U.S. federal contracts,https://channelvmedia.com/pr-case-studies/meteomatics/
+pr,1,agency,Channel V Media,Breezometer,yes,PR ROI of 500%,https://channelvmedia.com/pr-case-studies/breezometer/
+pr,1,agency,C8 Consulting,Reach Security,yes,500% revenue growth; 300% more new customers,https://www.c8consulting.co.uk/our-work/case-studies/accelerating-reach-securitys-market-momentum-through-strategic-communications/
+pr,1,agency,The Romans,OnePlus (Nord 4),no,Sales +13%,https://www.wearetheromans.com/work/Made-of-metal
+pr,1,agency,Spark PR,Merge,yes,50+ quality inbound leads at launch,https://sparkpr.com/case-studies/merge
+pr,1,agency,A D Communications,Siemens Asset Management Software,yes,113 leads at £385 CPL; ~£1.5M ARR,https://adcomms.co.uk/our-work/driving-1-5m-annual-recurring-revenue-for-siemens-asset-management-software
+pr,1,agency,Bellmont Partners,DigiKey,yes,Revenue 23% above market average,https://bellmontpartners.com/case-studies/digikey-2/
+pr,1,agency,MOTIM,Sprinklr (Brazil),yes,R$1M+ revenue; 5+ opportunities over R$1M,https://motim.cc/sprinklr/
+pr,1,agency,10Fold,TrapX,yes,"170 leads, 40 from the Fortune 500",https://10fold.com/case-studies/trapx/
+pr,1,agency,10Fold,Solutionary,yes,"1,000+ sales leads in the report's first year",https://10fold.com/case-studies/solutionary/
+pr,1,agency,Down at the Social,Chapter 2,no,"2,000+ app subscribers after UK launch",https://www.downatthesocial.co.uk/work/how-dats-made-chapter-2-famous
+pr,1,agency,CCgroup,Tribe Payments,yes,150+ MQLs from the launch,https://www.ccgrouppr.com/case_study/fame-fortune-in-fintech-launching-tribe-payments/
+pr,1,agency,PRGoeroes,SIFR,no,"1,500 sign-ups in one week",https://prgoeroes.com/sifr/
+pr,1,agency,BlueChip Communication,Hyperion Asset Management,no,A$1M+ investor inflows in 44 days,https://www.bluechipcommunication.com.au/case-studies/how-we-helped-hyperion-achieve-1-million-fum-inflow
+pr,1,agency,INK Communications,Open Lending,yes,27 vetted lead conversions from research,https://ink-co.com/case-study/building-credibility-interactive-b2b-content
+pr,1,agency,High-Rise Communications,Path Financial,no,62 consultation requests; 100 sign-ups in a day,https://highrisecommunications.co.uk/case-studies/path-financial/
+pr,1,agency,RO Team,Affirm (developer hiring),yes,641 candidate leads; 100+ developers hired,https://ro.team/en/case-study/employer-branding-hire-100-software-developers/
+influencer,1,agency,Ubiquitous,Gratsi,no,10x sales growth in one month,https://www.ubiquitousinfluence.com/post/gratsi-case-study
+influencer,1,agency,Ubiquitous,Litter-Robot,no,Six figures in additional revenue,https://www.ubiquitousinfluence.com/post/litter-robot-case-study
+influencer,1,agency,Ubiquitous,First Aid Beauty,no,TikTok Shop revenue 3.6x in first month,https://www.ubiquitousinfluence.com/post/first-aid-beauty-tiktok-shop-case-study
+influencer,1,agency,House of Marketers,Lessmore (Eatventure),no,46% lower cost per install; 28% higher D7 ROAS,https://houseofmarketers.com/lessmore-eatventure-tiktok-app-case-study/
+influencer,1,agency,House of Marketers,Stickerbox AI,no,$100K+ revenue in 10 days; 6x blended ROAS,https://houseofmarketers.com/stickerbox-ai-influencer-marketing-case-study/
+influencer,1,agency,House of Marketers,IGG (Lords Mobile),no,"82,000 app installs",https://houseofmarketers.com/igg-lords-mobile-app-install-case-study/
+influencer,1,agency,Territory Influence,Zalando,no,"10,212 new shop registrations",https://www.territory-influence.com/project/nano-influencer-for-e-commerce-zalando/
+influencer,1,agency,Territory Influence,Hepar (Nestle),no,Positive ROI 7.6 EUR; value sales +2.1%,https://www.territory-influence.com/project/nano-influencer-activation-for-nestle-hepar/
+influencer,1,agency,Territory Influence,Cafe Royal,no,Campaign ROI 5.44 EUR; sales volume +3.7%,https://www.territory-influence.com/project/caferoyal-campaign2/
+influencer,1,agency,Territory Influence,Naturactive (Pierre Fabre),no,Sell-out +75%,https://www.territory-influence.com/project/nano-micro-influencers-annual-plan-groupe-pierre-fabre/
+influencer,1,agency,Noise Media,Nanit,no,Monthly conversions +290% (check definition),https://www.noisemediagroup.co.uk/clients/nanit
+influencer,1,agency,Postgame,goodr,no,Sales +16.5% during March Madness,https://www.home.pstgm.com/case-study/goodr
+influencer,1,agency,Postgame,PSD,no,ROAS +17% vs account average; conversion rate +44%,https://www.home.pstgm.com/case-study/psd-underwear
+influencer,1,agency,Marketing Girlies (UGC agency),Gamma,yes,~1 in 3 Gamma sign-ups found it via a creator; 200M+ views,https://marketinggirlies.substack.com/p/how-we-brought-gamma-200m-organic
+influencer,1,founder,"Gamma (President, guest post)",Gamma,yes,Creators drove 1 in 3 new sign-ups as Gamma scaled to $100M ARR,https://www.growthunhinged.com/p/gamma-creator-playbook
+influencer,1,founder,Ahrefs (team),Ahrefs,yes,>$1M spent sponsoring creators; tracked sign-ups per campaign,https://ahrefs.com/blog/sponsoring-creators
+influencer,1,founder,Indie Hackers founder,Freemium app ($50/yr premium),no,$500 YouTube video -> 130 sign-ups in 2 days ($3.85/sign-up),https://www.indiehackers.com/post/e892abd4dc
+influencer,1,founder,Indie Hackers founder,Paid-reel campaign,no,"Viral paid reel -> 12,500 sign-ups; $5,600 revenue in a month",https://www.indiehackers.com/post/results-from-a-viral-reel-1-8m-views-traffic-revenue-more-2dc2c3aacc
+influencer,1,founder,Ahmed Sohail (founder),B2B SaaS (to $186K MRR),yes,"$47,000 on influencers -> 23 customers; per-influencer table",https://ahmedsohail.com/part-2-growth-acceleration-the-tactics-that-scaled-us-to-186k-mrr
+influencer,1,founder,Convex (team),Convex,yes,"~$100K on newsletter + creator sponsorships in 2 months -> very expensive, low-value visitors",https://stack.convex.dev/everything-we-tried-failed-except-for-this-one-weird-trick
+influencer,1,founder,Side-project founder (DEV),Side project,no,"$800 on 4 influencers -> 8 sign-ups, 0 paying customers",https://dev.to/alen_p/i-spent-800-on-influencer-marketing-for-my-side-project-heres-the-honest-math-1a04
+influencer,1,founder,SaaS founder (Medium),$5/month SaaS,yes,Micro-creator review -> 40 sign-ups in a week,https://medium.com/technical-excellence/how-i-got-my-first-500-paying-saas-users-at-5-month-without-pr-hype-or-a-big-budget-7b8190f66492
+influencer,1,founder,Joe Previte (founder),Vim for VSCode,no,"YouTuber collaboration -> ~$3,500 in sales",https://www.indiehackers.com/post/creators/becoming-an-influencer-with-42k-followers-but-struggling-to-find-product-market-fit-KHMNmZCQc01HbXbogfi7
+influencer,1,founder,David Attias (founder),STOPPR,no,2 viral influencer videos -> $5K revenue in 2 weeks; $14K/month at peak,https://www.indiehackers.com/post/tech/from-zero-to-10k-mo-app-portfolio-in-a-year-71h2PPGYn1VnPOkj9qi6
+influencer,1,founder,Florian Vates (founder),MonAi,no,Creator partnership -> $300 to $12K MRR in 2 months,https://www.indiehackers.com/post/partnering-up-with-a-content-creator-to-hit-50k-mo-QZTlkTd3spxX5N2rNc3Z
+influencer,1,founder,Indie Hackers founder (creator partnership),Creator co-built product,no,Creator with <6K YouTube subs -> $400 sales from one post,https://www.indiehackers.com/post/a-partnership-approach-to-monetization-801ffbbc79
+influencer,1,founder,Indie Hackers founder (TikTok partnerships),Productized service,yes,"TikTok creator partnerships -> +$4,000 MRR",https://www.indiehackers.com/post/i-used-tiktok-partnerships-to-grow-my-productized-service-by-4000-mrr-472f55cf3e
+influencer,1,founder,David Bressler (founder),Excelformulabot,no,Influencer shout-outs -> $3K MRR in 2 months,https://www.indiehackers.com/post/leveraging-no-code-and-influencers-to-hit-3k-mrr-in-2-months-david-bressler-of-excelformulabot-9ffd4bc22b
+influencer,1,founder,Indie Hackers founder (newsletters),Free international tool,no,"$8,521 on newsletter sponsorships -> 162 users (~$52/user)",https://www.indiehackers.com/post/newsletter-advertising-8-521-spent-heres-what-i-learned-35af080579
+influencer,1,founder,Developer-tool founder (DEV),Developer tool,yes,"Newsletter sponsorship -> 420 clicks at $0.35 CPC, 16 sales",https://dev.to/rafsilva85/how-newsletter-sponsorship-drove-sales-for-my-developer-tool-side-project-3fj4

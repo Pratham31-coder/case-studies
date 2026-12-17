@@ -1,0 +1,13 @@
+url,channel,agency,error
+https://castercomm.com/case-study/the-khronos-group-launching-a-first-of-its-kind-forum/,pr,Caster Communications,HTTP 404
+https://www.ambitiouspr.co.uk/portfolio-item/xledger-future-cfo-campaign/,pr,AMBITIOUS,HTTP 520
+https://www.society22pr.com/tapcart,pr,Society 22 PR,HTTP 404
+https://launchpadagency.com/case_study/ownphones/,pr,The LaunchPad Agency,"Failed to perform, curl: (92) HTTP/2 stream 5 reset by server (error 0x1 PROTOCOL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for "
+https://www.boscobel.com/electrosoft-case-study/,pr,Boscobel Marketing Communications,HTTP 502
+https://www.startups.com/articles/techcrunch-vs-producthunt-how-we-drove-1300-signups-in-2-days,pr,VentureApp (founder),HTTP 429
+https://www.c8consulting.co.uk/our-work/case-studies/accelerating-reach-securitys-market-momentum-through-strategic-communications/,pr,C8 Consulting,"Failed to perform, curl: (92) HTTP/2 stream 5 reset by server (error 0x1 PROTOCOL_ERROR). See https://curl.se/libcurl/c/libcurl-errors.html first for "
+https://motim.cc/sprinklr/,pr,MOTIM,HTTP 408
+https://www.territory-influence.com/project/nano-influencer-for-e-commerce-zalando/,influencer,Territory Influence,HTTP 404
+https://www.territory-influence.com/project/nano-influencer-activation-for-nestle-hepar/,influencer,Territory Influence,too little text
+https://www.territory-influence.com/project/caferoyal-campaign2/,influencer,Territory Influence,too little text
+https://www.territory-influence.com/project/nano-micro-influencers-annual-plan-groupe-pierre-fabre/,influencer,Territory Influence,too little text
